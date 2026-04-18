@@ -58,4 +58,4 @@ AuraDocs is a production-grade, full-stack Document Intelligence Platform built 
 - "Explain Like I'm 10 how the magical system works in this world."
 - "Compare the governance models presented in this book vs 1984."
 
-> Prepared with 🩵 by an AI coding assistant.
+> 
