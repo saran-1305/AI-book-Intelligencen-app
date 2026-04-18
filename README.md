@@ -1,0 +1,61 @@
+# AuraDocs: Document Intelligence Platform
+
+AuraDocs is a production-grade, full-stack Document Intelligence Platform built specifically for querying, indexing, and comparing books. Using a Retrieval-Augmented Generation (RAG) architecture, it offers deep semantic insights into text. 
+
+## Features
+- **Semantic Book Search:** Natural language search leveraging hybrid vectors (ChromaDB + BM25).
+- **Intelligent Chat Interface:** Ask questions about specific books, generate accurate answers with source citations.
+- **Explain Like I'm 10:** Simplified abstract explanations tailored for clarity.
+- **Side-by-Side Contextual Comparison:** Ask the AI to compare themes of one book against another.
+- **Clean Architecture Backend:** Django backend structured by robust service layers and decoupled logic.
+- **Modern Next.js Frontend:** A highly aesthetic, responsive React UI styled with Tailwind CSS dark mode and Lucide React icons.
+
+## Architecture 
+- **Backend**: Django REST Framework + Celery (Tasks) + Redis (Caching/Broker) + MySQL (Metadata)
+- **AI Core**: LangChain, sentence-transformers, ChromaDB vector store
+- **Frontend**: Next.js 14 App Router, Axios, Tailwind CSS
+- **LLM**: Agnostic logic seamlessly wraps OpenAI API or Local LM Studio bindings.
+
+## Setup Instructions
+
+### Backend Setup
+1. Open PowerShell / Terminal in `backend/`
+2. Create and activate a Virtual Environment:
+   ```bash
+   python -m venv venv
+   .\venv\Scripts\activate  # Windows
+   ```
+3. Install Dependencies:
+   ```bash
+   pip install -r requirements.txt
+   ```
+4. Setup Environment Config: Ensure `.env` exists in `backend/` based on the given template, and populate `OPENAI_API_KEY` or `LOCAL_LLM_URL`.
+5. Run Migrations:
+   ```bash
+   python manage.py migrate
+   ```
+6. Start Server:
+   ```bash
+   python manage.py runserver 8000
+   ```
+
+*(Note: Ensure Redis is running if you wish to run Celery locally via `celery -A core worker -l info`)*
+
+### Frontend Setup
+1. Open up a second terminal in `frontend/`
+2. Install Packages:
+   ```bash
+   npm install
+   ```
+3. Start Development Server:
+   ```bash
+   npm run dev
+   ```
+4. Navigate to `http://localhost:3000`
+
+### Sample Queries
+- "What is the primary motivation of the main character?"
+- "Explain Like I'm 10 how the magical system works in this world."
+- "Compare the governance models presented in this book vs 1984."
+
+> Prepared with 🩵 by an AI coding assistant.
