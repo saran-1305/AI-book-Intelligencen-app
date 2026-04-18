@@ -1,3 +1,4 @@
+<img width="1883" height="916" alt="Screenshot 2026-04-18 180732" src="https://github.com/user-attachments/assets/6dc9c022-24da-4ad9-8f28-a9cec66c286b" />
 # AuraDocs: Document Intelligence Platform
 
 AuraDocs is a production-grade, full-stack Document Intelligence Platform built specifically for querying, indexing, and comparing books. Using a Retrieval-Augmented Generation (RAG) architecture, it offers deep semantic insights into text. 
