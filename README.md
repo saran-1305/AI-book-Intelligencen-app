@@ -1,3 +1,5 @@
+<img width="1899" height="968" alt="Screenshot 2026-04-17 133048" src="https://github.com/user-attachments/assets/39b3967b-1886-4e0c-9c2f-23c70204c743" />
+<img width="1872" height="946" alt="Screenshot 2026-04-18 180717" src="https://github.com/user-attachments/assets/4c494aa5-043a-4ee6-9b2b-c6592b587e25" />
 <img width="1883" height="916" alt="Screenshot 2026-04-18 180732" src="https://github.com/user-attachments/assets/6dc9c022-24da-4ad9-8f28-a9cec66c286b" />
 # AuraDocs: Document Intelligence Platform
 
