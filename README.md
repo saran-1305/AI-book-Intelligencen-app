@@ -32,7 +32,25 @@ AuraDocs is a production-grade, full-stack Document Intelligence Platform built 
    ```bash
    pip install -r requirements.txt
    ```
-4. Setup Environment Config: Ensure `.env` exists in `backend/` based on the given template, and populate `OPENAI_API_KEY` or `LOCAL_LLM_URL`.
+4. ## 🔐 Environment Variables
+
+This project requires an API key to generate AI responses.
+
+### Step 1: Create a `.env` file inside the `backend/` folder
+
+### Step 2: Add your API key
+
+OPENROUTER_API_KEY=your_api_key_here
+
+### Step 3: Where to get the key?
+
+You can get a free API key from:
+https://openrouter.ai/
+
+### ⚠️ Important Notes
+- Do NOT commit your `.env` file to GitHub
+- The `.env.example` file is provided as a reference
+- The application will NOT work without adding your own API key
 5. Run Migrations:
    ```bash
    python manage.py migrate
